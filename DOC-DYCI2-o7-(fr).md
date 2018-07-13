@@ -16,7 +16,6 @@ Dans le cadre du développement de la version 7 d'OpenMusic, nous avons intégr�
 
 Segmenter un morceau de musique
 -
-
 Pour un fichier .wav, avec le logiciel AudioScuplt ` ? ` créez vous les marqueurs puis les labels que vous souhaitez en remplissant le champ `Label` dans les informations du marqueur (cmd + i). Ces labels peuvent être les accords correspondant à la partition du morceau par exemple. Si plusieurs marqueurs de suite ont le même label, vous pouvez ne mettre un label qu'au premier, OM comprendra que les suivants (jusqu'à un nouveau label non vide) valent le précédent. Sauvegardez les marqueurs dans un fichier sdif à la fin.  
     ![AudioScuplt example](Images/AudioSculpt.png "Marqueurs et labels")
          
@@ -45,8 +44,7 @@ Avec le patch GetLabels, connecté à la boîte sdiffile on formate le fichier e
 
 #### Générateur 
 On utilise ici la commande `dyci2generator` : sur la borne `MEMORY`, on connecte la liste des segments associés aux labels : ils doivent être au format `("(debut1 fin1)" "(debut2 fin2)"... )`. On connecte sur la borne `LABLS` la liste des labels, au format `("lab1" "lab2"...)`. Cette boîte nous renvoie dans `self` un élément de la classe Generator de DYCI2 qui nous permettra de formuler des requêtes.
-
-    ![Making a generator](Images/MakeGen.png "Making a generator")
+![Making a generator](Images/MakeGen.png "Making a generator")
     	        
 
 ### Fichier .midi
@@ -60,8 +58,10 @@ Commande `dyci2query` : on connecte sur la borne `SELF` un élément de la class
 ![Making a query](Images/MakeQuery.png "Faire une requête")
 On a également nombre d'options pour les requêtes : avec la commande  `dyci2setparam` : on connecte sur la borne `SELF` un élément de la classe Generator, sur la seconde borne `TYPE` le type de vos arguments (pour l'instant il n'y a qu'"int"), sur la borne `PARAMETER` le paramètre que vous voulez changer (pour l'instant il n'y a qu'"avoid\_repetitions\_mode" et "max\_continuity") et dans la quatrième borne `VALUE` la valeur (au bon type) à laquelle vous voulez mettre le paramètre. 
     		
-+ avoid\_repetitions\_mode : explication 
-+ max\_continuity : explication
++ avoid\_repetitions\_mode : - mis à 0 : empêche l'utilisation d'un même segment deux fois dans la séquence de sortie.
+							 - mis à 1 : lorsque plusieurs segments peuvent être utilisés pour la séquence de sortie, DYCI2 privilégie le segment le moins utilisé.
+							 - mis à 2 : permet d'utiliser un nombre infini de fois tout segement pour la séquence de sortie.
++ max\_continuity : prend en argument un entier naturel qui représente la taille acceptée d'une suite de segments dans la séquence de sortie qui se suivaient dans la mémoire d'origine. 0 oblige donc à sauter d'un segment à un autre non-voisin à chaque fois.
 
 
 
