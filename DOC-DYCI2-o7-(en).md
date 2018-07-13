@@ -55,11 +55,11 @@ In order to use the `dyci2query` command, connect on the `SELF` spot an element 
 ![Making a query](Images/MakeQuery.png "Making a query")
 We also have a lot of options: with the `dyci2setparam` command, you can connect on the `SELF` spot an element from the DYCI2 Generator class, on the `TYPE` spot type of your input (currently, only integers exist in), on the `PARAMETER` spot, the parameter you want to change (currently, only "avoid\_repetitions\_mode" and "max\_continuity" exist) and int the fourth spot, the `VALUE` spot, put the value of your parameter.  
 ![Setting parameters](Images/SetParam.png "Setting parameters")
-+ avoid\_repetitions\_mode : 
++ `avoid\_repetitions\_mode` : 
     - set at 0: avoid many use of the same segment from the memory in the output sequence.
     - set at 1: it favors the least used segments for the output sequence.
     - set at 2: allow repetition of every segments in the output sequence.
-+ max\_continuity : the input must be a natural integer which represents the maximum length of a segments sequence from the memory in the output sequence.
++ `max\_continuity` : the input must be a natural integer which represents the maximum length of a segments sequence from the memory in the output sequence.
  	   
 
 
