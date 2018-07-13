@@ -1,0 +1,64 @@
+DOC DYCI2/o7
+==
+Victoire Siguret, Jean Bresson, Jérôme Nika — STMS lab IRCAM / CNRS / Sorbonne Université, 2018
+    	 
+
+For the development of OpenMusic 7, we worked in accordance with DYCI2 (Dynamics of Creative Improvised Interaction): this is library designed for improvisation and style imitation. It works with some abstract labels (which could be chords etc.) that have to match with segments of the memory. It tries to reproduce sequences data which are similar to the memory but that not exactly equal. A new aspect of this is that when you makes a new generation, you can drive this generation, with a lot of parameters, find the best correspondance between sequences, following a given scenario, so that is not completely randomized. You will find here some precisions about how using DYCI2 in OpenMusic.
+
+
+
+
+A piece of music segmentation 
+-
+On a .wav file, use AudioSculpt in order to create by yourself markers and labels: so, in your markers information, fill the correspondant label (cmd + i), in the `Label` square. These labels can be for instance chords, notes, tones or shades. If many markers following each other have the same labels, you can only fill the first maker with the corresponding label and fill then the first marker whose label is different, OM will understand that empty labels are like the previous not empty.
+![AudioScuplt example](Images/AudioSculpt.png "Markers & labels")
+Save it then in a .sdif format.
+
+
+
+
+Loading memory in OM
+-
+### .wav file
+![Loading memory](Images/Chargement.png "Loading memory")
+Unlock these four boxes (b) and evaluate the `file chooser` boxes. On the first, which is connect to the `sdiffile`, your .sdif file: the one you saved earlier. On the second, choose your audio file in a .wav format. Lock these boxes, evaluate the remaining boxes, then lock them.
+
+
+### .midi file
+
+
+
+
+
+Making a generator
+-
+
+
+### .wav file
+#### Getting labels
+With the `GetLabels` patch, whose two input are connected to the `sdiffile` box, you formate your .sdif file, then you collect in the first output your labels like ( ("nil" "nil" ... "C" "C" "A" "A" "G" "G" "G" ...) for our example, and in the second your segments corresponding to your labels.  
+![Labels output](Images/SortieLabels.png "GetLabels output")
+
+
+#### Making a generator
+We use for this the `dyci2generator` command. On the `MEMORY` spot, connect your segments list, formatted like `("(start1 end1)" "(start2 end2)"...)`. On the `LABLS` spot, connect your labels list, formatted like `("lab1" "lab2"...)`. This box give us in the `self` an element from the DYCI2 Generator class which is made for queries.  
+![Making a generator](Images/MakeGen.png "Making a generator")
+
+
+### .midi file
+
+
+
+Making queries
+-
+In order to use the `dyci2query` command, connect on the `SELF` spot an element from the DYCI2 Generator class and on the `QUERY` a labels query formatted like `("lab1" "lab2"...)`. In fact, this query is the result of a patch whose input is your query on the `textbuffer` written like `lab1 lab2 lab3...` and where you have to avoid space and replace it by a '-' character. This box, `dyci2query` return a segments list that respects your contraints. It still must be formatted but that is your result.
+![Making a query](Images/MakeQuery.png "Making a query")
+We also have a lot of options: with the `dyci2setparam` command, you can connect on the `SELF` spot an element from the DYCI2 Generator class, on the `TYPE` spot type of your input (currently, only integers exist in), on the `PARAMETER` spot, the parameter you want to change (currently, only "avoid\_repetitions\_mode" and "max\_continuity" exist) and int the fourth spot, the `VALUE` spot, put the value of your parameter.  
+![Setting parameters](Images/SetParam.png "Setting parameters")
++ avoid\_repetitions\_mode : explanation
++ max\_continuity : explanation
+ 	   
+
+
+
+
