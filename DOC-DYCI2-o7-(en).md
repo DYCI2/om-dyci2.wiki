@@ -1,6 +1,6 @@
 DOC DYCI2/o7
 ==
-Victoire Siguret, Jean Bresson, Jérôme Nika — STMS lab IRCAM / CNRS / Sorbonne Université, 2018
+© Victoire Siguret, Jean Bresson, Jérôme Nika — STMS lab IRCAM / CNRS / Sorbonne Université, 2018
     	 
 
 For the development of OpenMusic 7, we worked in accordance with DYCI2 (Dynamics of Creative Improvised Interaction): this is a library designed for improvisation and style imitation. It works with some abstract labels (which could be chords etc.) that have to match with segments of the memory. It tries to reproduce sequences data which are similar to the memory but that not exactly equal. A new aspect of this is that when you makes a new generation, you can drive this generation, with a lot of parameters, find the best correspondance between sequences, following a given scenario, so that is not completely randomized. You will find here some precisions about how using DYCI2 in OpenMusic.
@@ -59,7 +59,7 @@ We also have a lot of options: with the `dyci2setparam` command, you can connect
     - set at 0: avoid many use of the same segment from the memory in the output sequence.
     - set at 1: it favors the least used segments for the output sequence.
     - set at 2: allow repetition of every segments in the output sequence.
-+ `max\_continuity` : the input must be a natural integer which represents the maximum length of a segments sequence from the memory in the output sequence.
++ `max\_continuity : the input must be a natural integer which represents the maximum length of a segments sequence from the memory in the output sequence.
  	   
 
 

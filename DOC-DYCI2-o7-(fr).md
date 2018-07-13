@@ -1,7 +1,7 @@
 DOC DYCI2/o7
 ==
 
-Victoire Siguret, Jean Bresson, Jérôme Nika — STMS lab IRCAM / CNRS / Sorbonne Université, 2018 
+© Victoire Siguret, Jean Bresson, Jérôme Nika — STMS lab IRCAM / CNRS / Sorbonne Université, 2018 
 
 
 
