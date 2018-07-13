@@ -16,7 +16,6 @@ On a .wav file, use AudioSculpt in order to create by yourself markers and label
 
 
 
-
 Loading memory in OM
 -
 ### .wav file
@@ -51,9 +50,13 @@ We use for this the `dyci2generator` command. On the `MEMORY` spot, connect your
 
 Making queries
 -
+### Queries
 In order to use the `dyci2query` command, connect on the `SELF` spot an element from the DYCI2 Generator class and on the `QUERY` a labels query formatted like `("lab1" "lab2"...)`. In fact, this query is the result of a patch whose input is your query on the `textbuffer` written like `lab1 lab2 lab3...` and where you have to avoid spaces and replace them by a '-' character. This box, `dyci2query`, returns a segments list that respects your contraints. It still must be formatted but that is your result.
 ![Making a query](Images/MakeQuery.png "Making a query")
-We also have a lot of options: with the `dyci2setparam` command, you can connect on the `SELF` spot an element from the DYCI2 Generator class, on the `TYPE` spot type of your input (currently, only integers exist in), on the `PARAMETER` spot, the parameter you want to change (currently, only "avoid\_repetitions\_mode" and "max\_continuity" exist) and in the fourth spot, the `VALUE` spot, put the value of your parameter.  
+
+
+###Setting parameters
+We also have a lot of options with which you can drive your scenario generation: with the `dyci2setparam` command, you can connect on the `SELF` spot an element from the DYCI2 Generator class, on the `TYPE` spot type of your input (currently, only integers exist in), on the `PARAMETER` spot, the parameter you want to change (currently, only "avoid\_repetitions\_mode" and "max\_continuity" exist) and in the fourth spot, the `VALUE` spot, put the value of your parameter.  
 ![Setting parameters](Images/SetParam.png "Setting parameters")
 + `avoid\_repetitions\_mode` : 
     - set at 0: it avoids many use of the same segment from the memory in the output sequence.

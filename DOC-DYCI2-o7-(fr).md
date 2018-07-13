@@ -54,8 +54,12 @@ On utilise ici la commande `dyci2generator` : sur la borne `MEMORY`, on connecte
 
 Faire des requêtes
 -
+### Requêtes
 Commande `dyci2query` : on connecte sur la borne `SELF` un élément de la classe Generator et sur la borne `QUERY` une requête de labels existant sous la forme `("lab1" "lab2"...)`. Cette boîte nous renvoie une liste de segments associés aux labels de votre requête, de type `("(deb1 fin1)" "(deb2 fin2)"... )`. Il faut encore la mettre en forme et la remixer (crossfade etc.) pour qu'elle soit lue. 
 ![Making a query](Images/MakeQuery.png "Faire une requête")
+
+
+### Paramètres
 On a également nombre d'options pour les requêtes : avec la commande  `dyci2setparam` : on connecte sur la borne `SELF` un élément de la classe Generator, sur la seconde borne `TYPE` le type de vos arguments (pour l'instant il n'y a qu'"int"), sur la borne `PARAMETER` le paramètre que vous voulez changer (pour l'instant il n'y a qu'"avoid\_repetitions\_mode" et "max\_continuity") et dans la quatrième borne `VALUE` la valeur (au bon type) à laquelle vous voulez mettre le paramètre. 
     		
 + `avoid\_repetitions\_mode` : 
