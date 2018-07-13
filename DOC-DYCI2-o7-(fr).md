@@ -58,9 +58,11 @@ Commande `dyci2query` : on connecte sur la borne `SELF` un élément de la class
 ![Making a query](Images/MakeQuery.png "Faire une requête")
 On a également nombre d'options pour les requêtes : avec la commande  `dyci2setparam` : on connecte sur la borne `SELF` un élément de la classe Generator, sur la seconde borne `TYPE` le type de vos arguments (pour l'instant il n'y a qu'"int"), sur la borne `PARAMETER` le paramètre que vous voulez changer (pour l'instant il n'y a qu'"avoid\_repetitions\_mode" et "max\_continuity") et dans la quatrième borne `VALUE` la valeur (au bon type) à laquelle vous voulez mettre le paramètre. 
     		
-+ avoid\_repetitions\_mode : - mis à 0 : empêche l'utilisation d'un même segment deux fois dans la séquence de sortie.
-							 - mis à 1 : lorsque plusieurs segments peuvent être utilisés pour la séquence de sortie, DYCI2 privilégie le segment le moins utilisé.
-							 - mis à 2 : permet d'utiliser un nombre infini de fois tout segement pour la séquence de sortie.
++ avoid\_repetitions\_mode : 
+- mis à 0 : empêche l'utilisation d'un même segment deux fois dans la séquence de sortie.
+- mis à 1 : lorsque plusieurs segments peuvent être utilisés pour la séquence de sortie, DYCI2 privilégie le segment le moins utilisé.
+- mis à 2 : permet d'utiliser un nombre infini de fois tout segement pour la séquence de sortie.
+
 + max\_continuity : prend en argument un entier naturel qui représente la taille acceptée d'une suite de segments dans la séquence de sortie qui se suivaient dans la mémoire d'origine. 0 oblige donc à sauter d'un segment à un autre non-voisin à chaque fois.
 
 
