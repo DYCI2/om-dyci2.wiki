@@ -21,7 +21,7 @@ Loading memory in OM
 -
 ### .wav file
 ![Loading memory](Images/Chargement.png "Loading memory")
-Unlock these four boxes (b) and evaluate the `file chooser` boxes. On the first, which is connect to the `sdiffile`, your .sdif file: the one you saved earlier. On the second, choose your audio file in a .wav format. Lock these boxes, evaluate the remaining boxes, then lock them.
+Unlock these four boxes (b) and evaluate the `file chooser` boxes. On the first, which is connect to the `sdiffile` box, your .sdif file: the one you saved earlier. On the second, choose your audio file in a .wav format. Lock these boxes, evaluate the remaining boxes, then lock them.
 
 
 ### .midi file
@@ -36,12 +36,12 @@ Making a generator
 
 ### .wav file
 #### Getting labels
-With the `GetLabels` patch, whose two input are connected to the `sdiffile` box, you formate your .sdif file, then you collect in the first output your labels like ( ("nil" "nil" ... "C" "C" "A" "A" "G" "G" "G" ...) for our example, and in the second your segments corresponding to your labels.  
+With the `GetLabels` patch, whose two input are connected to the `sdiffile` box, you formate your .sdif file, then you collect in the first output your labels like `( ("nil" "nil" ... "C" "C" "A" "A" "G" "G" "G" ...)` for our example, and in the second your segments corresponding to your labels.  
 ![Labels output](Images/SortieLabels.png "GetLabels output")
 
 
 #### Making a generator
-We use for this the `dyci2generator` command. On the `MEMORY` spot, connect your segments list, formatted like `("(start1 end1)" "(start2 end2)"...)`. On the `LABLS` spot, connect your labels list, formatted like `("lab1" "lab2"...)`. This box give us in the `self` an element from the DYCI2 Generator class which is made for queries.  
+We use for this the `dyci2generator` command. On the `MEMORY` spot, connect your segments list, formatted like `("(start1 end1)" "(start2 end2)"...)`. On the `LABLS` spot, connect your labels list, formatted like `("lab1" "lab2"...)`. This box gives us in the `self` spot an element from the DYCI2 Generator class which is made for queries.  
 ![Making a generator](Images/MakeGen.png "Making a generator")
 
 
@@ -51,15 +51,15 @@ We use for this the `dyci2generator` command. On the `MEMORY` spot, connect your
 
 Making queries
 -
-In order to use the `dyci2query` command, connect on the `SELF` spot an element from the DYCI2 Generator class and on the `QUERY` a labels query formatted like `("lab1" "lab2"...)`. In fact, this query is the result of a patch whose input is your query on the `textbuffer` written like `lab1 lab2 lab3...` and where you have to avoid space and replace it by a '-' character. This box, `dyci2query` return a segments list that respects your contraints. It still must be formatted but that is your result.
+In order to use the `dyci2query` command, connect on the `SELF` spot an element from the DYCI2 Generator class and on the `QUERY` a labels query formatted like `("lab1" "lab2"...)`. In fact, this query is the result of a patch whose input is your query on the `textbuffer` written like `lab1 lab2 lab3...` and where you have to avoid spaces and replace them by a '-' character. This box, `dyci2query`, returns a segments list that respects your contraints. It still must be formatted but that is your result.
 ![Making a query](Images/MakeQuery.png "Making a query")
-We also have a lot of options: with the `dyci2setparam` command, you can connect on the `SELF` spot an element from the DYCI2 Generator class, on the `TYPE` spot type of your input (currently, only integers exist in), on the `PARAMETER` spot, the parameter you want to change (currently, only "avoid\_repetitions\_mode" and "max\_continuity" exist) and int the fourth spot, the `VALUE` spot, put the value of your parameter.  
+We also have a lot of options: with the `dyci2setparam` command, you can connect on the `SELF` spot an element from the DYCI2 Generator class, on the `TYPE` spot type of your input (currently, only integers exist in), on the `PARAMETER` spot, the parameter you want to change (currently, only "avoid\_repetitions\_mode" and "max\_continuity" exist) and in the fourth spot, the `VALUE` spot, put the value of your parameter.  
 ![Setting parameters](Images/SetParam.png "Setting parameters")
 + `avoid\_repetitions\_mode` : 
-    - set at 0: avoid many use of the same segment from the memory in the output sequence.
+    - set at 0: it avoids many use of the same segment from the memory in the output sequence.
     - set at 1: it favors the least used segments for the output sequence.
-    - set at 2: allow repetition of every segments in the output sequence.
-+ `max\_continuity : the input must be a natural integer which represents the maximum length of a segments sequence from the memory in the output sequence.
+    - set at 2: it allows repetitions of every segments in the output sequence.
++ `max\_continuity` : the input must be a natural integer which represents the maximum length of a segments sequence from the memory in the output sequence.
  	   
 
 
