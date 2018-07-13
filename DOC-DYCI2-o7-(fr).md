@@ -61,7 +61,7 @@ Commande `dyci2query` : on connecte sur la borne `SELF` un élément de la class
 
 ### Paramètres
 On a également nombre d'options pour les requêtes : avec la commande  `dyci2setparam` : on connecte sur la borne `SELF` un élément de la classe Generator, sur la seconde borne `TYPE` le type de vos arguments (pour l'instant il n'y a qu'"int"), sur la borne `PARAMETER` le paramètre que vous voulez changer (pour l'instant il n'y a qu'"avoid\_repetitions\_mode" et "max\_continuity") et dans la quatrième borne `VALUE` la valeur (au bon type) à laquelle vous voulez mettre le paramètre. 
-    		
+![Setting parameters](Images/SetParam.png "Paramètres")  		
 + `avoid\_repetitions\_mode` : 
     - mis à 0 : empêche l'utilisation d'un même segment deux fois dans la séquence de sortie.
     - mis à 1 : lorsque plusieurs segments peuvent être utilisés pour la séquence de sortie, DYCI2 privilégie le segment le moins utilisé.
