@@ -10,9 +10,9 @@ For the development of OpenMusic 7, we worked in accordance with DYCI2 (Dynamics
 
 A piece of music segmentation 
 -
-On a .wav file, use AudioSculpt in order to create by yourself markers and labels: so, in your markers information, fill the correspondant label (cmd + i), in the `Label` square. These labels can be for instance chords, notes, tones or shades. If many markers following each other have the same labels, you can only fill the first maker with the corresponding label and fill then the first marker whose label is different, OM will understand that empty labels are like the previous not empty.
+On a .wav file, use AudioSculpt in order to create by yourself markers and labels: so, in your markers information, fill the correspondant label (cmd + i), in the `Label` square. These labels can be for instance chords, notes, tones or shades. If many markers following each other have the same labels, you can only fill the first maker with the corresponding label and fill then the first marker whose label is different, OM will understand that empty labels are like the previous not empty. Save it then in a .sdif format.
 ![AudioScuplt example](Images/AudioSculpt.png "Markers & labels")
-Save it then in a .sdif format.
+
 
 
 
