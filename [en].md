@@ -78,7 +78,7 @@ The function `dyci2query` allows to get a new generated sequence from a trained 
 
 Depending on how the memory was formatted, adequate operations must be done to reconstitute a musical sequence (e.g. concatenating MIDI chucks, sequencing audio buffers, etc.)
 
-<img src="./Images/patch-query.png" width=400>
+<img src="./Images/patch-query.png">
 
 
 #### Query input
@@ -90,14 +90,20 @@ The `TEXTBUFFER` object can be convenient to easily input queries in `dyci2query
  
 # Generation parameters
 
-We also have a lot of options with which you can drive your scenario generation: with the `dyci2setparam` command, you can connect on the `SELF` spot an element from the DYCI2 Generator class, on the `TYPE` spot type of your input (currently, only integers exist in), on the `PARAMETER` spot, the parameter you want to change (currently, only "avoid\_repetitions\_mode" and "max\_continuity" exist) and in the fourth spot, the `VALUE` spot, put the value of your parameter.  
+A lot of options and parameters in DYCI2 allow you to drive the scenario generation. 
+The `dyci2setparam` command, allows to set parameyters of the `DYCI2Generator`.
+Select the `parameter` (a string corresponding to its name — see DYCI2 documentation for more info) and set the `value`. 
 
 ![Setting parameters](Images/SetParam.png "Setting parameters")
-+ `avoid\_repetitions\_mode` : 
-    - set at 0: it avoids many use of the same segment from the memory in the output sequence.
-    - set at 1: it favors the least used segments for the output sequence.
-    - set at 2: it allows repetitions of every segments in the output sequence.
-+ `max\_continuity` : the input must be a natural integer which represents the maximum length of a segments sequence from the memory in the output sequence.
+
+Two main parameters are currently used:
+
++ `avoid_repetitions_mode` (= {0,1,2}):
+    - 0: avoids several use of the same segment from the memory in the output sequence.
+    - 1: favors the least used segments for the output sequence.
+    - 2: allows repetitions of segments in the output sequence.
+
++ `max_continuity` (= int): the maximum length of a segments sequence from the memory in the output sequence.
  	   
 
 
