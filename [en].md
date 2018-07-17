@@ -17,10 +17,26 @@ Once the generator is initialized, a query can be made using the **dyi2query** f
 The patch _dyci2generator-basic_ provided with the library reproduces a similar example.
 
 
+# Musical sequences
+
+In most case with real musical sequences, the memory will simply consist in indices or time markers indicating the beginning and end time of each segment.
+These markers can correspond from to the markers in an audio file, chords or other events in a MIDI sequence, etc. (see examples below).
+
+Depending on the application at hand, a first trick will be to convert both the list of time markers and the corresponding labels into lists of strings suitablme to initalize a DYCI2Generator. A second trick will be to recombine a sequence from the new list of memory segments. 
+
+Two cases are covered in teh library examples: a segmented and labelled audio file, and a MIDI file including text labels.
+
+# Audio file
+
+Let's start with an OM audio file (SOUND object) containing labelled markers.
+In o7, markers and labels can be easily extracted using the corresponding additional (_keyword_) inputs of the SOUND box:
+
+
+
 
 
 # A piece of music segmentation 
--
+
 On a .wav file, use AudioSculpt in order to create by yourself markers and labels: so, in your markers information, fill the correspondant label (cmd + i), in the `Label` square. These labels can be for instance chords, notes, tones or shades. If many markers following each other have the same labels, you can only fill the first maker with the corresponding label and fill then the first marker whose label is different, OM will understand that empty labels are like the previous not empty. Save it then in a .sdif format.
 ![AudioScuplt example](Images/AudioSculpt.png "Markers & labels")
 
