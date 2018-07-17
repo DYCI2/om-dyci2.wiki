@@ -30,22 +30,24 @@ Two cases are covered in teh library examples: a segmented and labelled audio fi
 
 Let's start with an OM audio file (SOUND object) containing labelled markers.
 
-<img src="./Images/sound-markers">
+<img src="./Images/sound-markers.png">
 
 In o7, markers and labels can be set and extracted using the **:markers** inputs of the SOUND box. Labeled markers are output as a list of ((time "label") (time "label") ...). 
 From this list needs to be gereated:
 * A list of segments formatted as strings: ("(t1 t2)" "(t2 t3)" ...)
 * A list of labels
 
+<img src="./Images/markers-to-dyci2.png">
 
 The result of a query is a new list of ("(ta ta+1)" ... "(tx tx+1)" ...).
 From this list needs to be retrieved and sequenced segments if the original audio file.
 This can also be done using standard OM audio tools.
+
 => See the patch _dyci2generator-audio_ provided in the library
 
 
 
-# A piece of music segmentation 
+# Get labeled memory from an audiofile
 
 On a .wav file, use AudioSculpt in order to create by yourself markers and labels: so, in your markers information, fill the correspondant label (cmd + i), in the `Label` square. These labels can be for instance chords, notes, tones or shades. If many markers following each other have the same labels, you can only fill the first maker with the corresponding label and fill then the first marker whose label is different, OM will understand that empty labels are like the previous not empty. Save it then in a .sdif format.
 ![AudioScuplt example](Images/AudioSculpt.png "Markers & labels")
