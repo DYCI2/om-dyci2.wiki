@@ -6,6 +6,6 @@ See: http://repmus.ircam.fr/downloads/docs/DYCI2_library/
 
 **OM-DYCI2** allows you to use this library, to learn and regenerate sequences from musical material (MIDI, audio, ...) in the OM/o7 computer-aided composition environments.  
 
-These pages provide basic instructiosn and examples
-* [in English]([en])
-* [in French]([fr])
+These pages provide basic instructions and examples:
+* [In English]([en])
+* [In French]([fr])
