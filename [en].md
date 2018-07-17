@@ -9,10 +9,10 @@ The [DYCI2 library](http://repmus.ircam.fr/downloads/docs/DYCI2_library/) was de
 The main object in **om-dyci2** is **DYCI2GENERATOR**. It is initialized with a memory (list of "segments") and a sequence of labels indexing this memory (=> two lists of the same length).
 Currently **DYCI2GENERATOR** only support strings as memory segments and labels.
 
-<img src="./Images/dyci2basic.png" align="right">
-In this simple example the memory is a simple list of 9 segments ("s1", ..., "s9") indexed by an alphabet of 3 labels ("A", "B", or "C").
-
+In the simple example below the memory is a simple list of 9 segments ("s1", ..., "s9") indexed by an alphabet of 3 labels ("A", "B", or "C").
 Once the generator is initialized, a query can be made using the **dyi2query** function, and a new list of labels driving the sequence called the _scenario_.
+
+<img src="./Images/dyci2basic.png" align="middle" width=80%>
 
 The patch _dyci2generator-basic_ provided with the library reproduces a similar example.
 
