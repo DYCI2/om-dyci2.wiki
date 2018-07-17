@@ -4,4 +4,4 @@ DYCI2 is a set of python modules defining models and tools for creative generati
 
 See: http://repmus.ircam.fr/downloads/docs/DYCI2_library/
 
-**OM-DYCI2** allows you to use this library, to learn and regenerate sequences from musical material (MIDI, audio, ...) ib the OM/o7 computer-aided composition environments.  
+**OM-DYCI2** allows you to use this library, to learn and regenerate sequences from musical material (MIDI, audio, ...) in the OM/o7 computer-aided composition environments.  
