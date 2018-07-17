@@ -58,7 +58,7 @@ OM/o7 provide tools to process files and extract labels and time markers coming 
 IRCAM's [AudioSculpt](http://forumnet.ircam.fr/fr/produit/audiosculpt/) for instance provides powerful means to automatically segment an audio file in beats and let you input labels attached to the beat markers. 
 Markers can then be exported as SDIF files, and imported in OM.
 
-<img src="./Images/getsdifdata.png" align=right width=220>
+<img src="./Images/getsdifdata.png" width=240>
 
 Depending on your annotation and storage convention, different patches will need to be programmed to retreive the correct format for memory and labels.
 
