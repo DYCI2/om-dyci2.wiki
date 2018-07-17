@@ -29,9 +29,19 @@ Two cases are covered in teh library examples: a segmented and labelled audio fi
 # Audio file
 
 Let's start with an OM audio file (SOUND object) containing labelled markers.
-In o7, markers and labels can be easily extracted using the corresponding additional (_keyword_) inputs of the SOUND box:
+
+<img src="./Images/sound-markers">
+
+In o7, markers and labels can be set and extracted using the **:markers** inputs of the SOUND box. Labeled markers are output as a list of ((time "label") (time "label") ...). 
+From this list needs to be gereated:
+* A list of segments formatted as strings: ("(t1 t2)" "(t2 t3)" ...)
+* A list of labels
 
 
+The result of a query is a new list of ("(ta ta+1)" ... "(tx tx+1)" ...).
+From this list needs to be retrieved and sequenced segments if the original audio file.
+This can also be done using standard OM audio tools.
+=> See the patch _dyci2generator-audio_ provided in the library
 
 
 
