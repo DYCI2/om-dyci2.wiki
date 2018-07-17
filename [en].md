@@ -24,7 +24,10 @@ These markers can correspond from to the markers in an audio file, chords or oth
 
 Depending on the application at hand, a first trick will be to convert both the list of time markers and the corresponding labels into lists of strings suitablme to initalize a DYCI2Generator. A second trick will be to recombine a sequence from the new list of memory segments. 
 
-Two cases are covered in teh library examples: a segmented and labelled audio file, and a MIDI file including text labels.
+Two cases are covered in the library examples: 
+* a segmented and labelled audio file
+* a MIDI file including text labels.
+
 
 # Audio file
 
@@ -46,11 +49,19 @@ This can also be done using standard OM audio tools.
 => See the patch _dyci2generator-audio_ provided in the library
 
 
+### Hint: get markers and labels from an external software
 
-# Get labeled memory from an audiofile
+OM/o7 provide tools to process files and extract labels and time markers coming from external tools.  
 
-On a .wav file, use AudioSculpt in order to create by yourself markers and labels: so, in your markers information, fill the correspondant label (cmd + i), in the `Label` square. These labels can be for instance chords, notes, tones or shades. If many markers following each other have the same labels, you can only fill the first maker with the corresponding label and fill then the first marker whose label is different, OM will understand that empty labels are like the previous not empty. Save it then in a .sdif format.
-![AudioScuplt example](Images/AudioSculpt.png "Markers & labels")
+<img src="./Images/AudioSculpt.png" align=right width=220>
+
+AudioSculpt for instance provides powerful means to automatically segment an audio file in beats and let you input labels attached to the beat markers. 
+Markers can then be exported as SDIF files, and imported in OM.
+
+<img src="./Images/getsdifdata.png" align=right width=220>
+
+Depending on your annotation and storage convention, different patches will need to be programmed to retreive the correct foprmat for memory and labels.
+
 
 
 
