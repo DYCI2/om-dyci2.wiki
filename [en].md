@@ -98,12 +98,12 @@ Select the `parameter` (a string corresponding to its name — see DYCI2 documen
 
 Two main parameters are currently used:
 
-+ `avoid_repetitions_mode` (= {0,1,2}):
++ `avoid_repetitions_mode`:
     - 0: avoids several use of the same segment from the memory in the output sequence.
     - 1: favors the least used segments for the output sequence.
     - 2: allows repetitions of segments in the output sequence.
 
-+ `max_continuity` (= int): the maximum length of a segments sequence from the memory in the output sequence.
++ `max_continuity`: the maximum length of a segments sequence from the memory in the output sequence.
  	   
 
 
