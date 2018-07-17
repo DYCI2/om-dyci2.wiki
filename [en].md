@@ -51,7 +51,7 @@ This can also be done using standard OM audio tools.
 
 #### Get markers and labels from an external software:
 
-<img src="./Images/AudioSculpt.png" align=right width=250>
+<img src="./Images/AudioSculpt.png" align=right width=300>
 
 OM/o7 provide tools to process files and extract labels and time markers coming from external tools.  
 
@@ -78,7 +78,7 @@ The function `dyci2query` allows to get a new generated sequence from a trained 
 
 Depending on how the memory was formatted, adequate operations must be done to reconstitute a musical sequence (e.g. concatenating MIDI chucks, sequencing audio buffers, etc.)
 
-<img src="./Images/patch-query.png" width=420>
+<img src="./Images/patch-query.png" width=500>
 
 
 #### Query input
