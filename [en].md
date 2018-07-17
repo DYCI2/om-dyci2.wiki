@@ -4,9 +4,22 @@ The [DYCI2 library](http://repmus.ircam.fr/downloads/docs/DYCI2_library/) was de
 <!-- A new aspect of this is that when you makes a new generation, you can drive this generation, with a lot of parameters, find the best correspondance between sequences, following a given scenario, so that is not completely randomized. You will find here some precisions about how using DYCI2 in OpenMusic. -->
 
 
+# Basics
+
+The main object in **om-dyci2** is **DYCI2GENERATOR**. It is initialized with a memory (list of "segments") and a sequence of labels indexing this memory (=> two lists of the same length).
+Currently **DYCI2GENERATOR** only support strings as memory segments and labels.
+
+<img src="./Images/dyci2basic.png" align="right">
+In this simple example the memory is a simple list of 9 segments ("s1", ..., "s9") indexed by an alphabet of 3 labels ("A", "B", or "C").
+
+Once the generator is initialized, a query can be made using the **dyi2query** function, and a new list of labels driving the sequence called the _scenario_.
+
+The patch _dyci2generator-basic_ provided with the library reproduces a similar example.
 
 
-A piece of music segmentation 
+
+
+# A piece of music segmentation 
 -
 On a .wav file, use AudioSculpt in order to create by yourself markers and labels: so, in your markers information, fill the correspondant label (cmd + i), in the `Label` square. These labels can be for instance chords, notes, tones or shades. If many markers following each other have the same labels, you can only fill the first maker with the corresponding label and fill then the first marker whose label is different, OM will understand that empty labels are like the previous not empty. Save it then in a .sdif format.
 ![AudioScuplt example](Images/AudioSculpt.png "Markers & labels")
