@@ -1,9 +1,3 @@
-DOC DYCI2/o7
-==
-
-© Victoire Siguret, Jean Bresson, Jérôme Nika — STMS lab IRCAM / CNRS / Sorbonne Université, 2018 
-
-
 
 Dans le cadre du développement de la version 7 d'OpenMusic, nous avons intégré la librairie DYCI2 (Dynamics of Creative Improvised Interaction) à l'environnement OM : cette librairie a été conçue pour l'improvisation donc, et notamment pour une improvisation guidée. Elle travaille sur des séquences de labels abstraits (pouvant être des accords, des façons de jouer (vibrato, staccato...), des mouvements dans un morceau etc.), existant dans sa mémoire (que vous aurez chargée au préalable : un ou plusieurs morceaux segmentés avec ces mêmes labels). DYCI2 essaye alors de reproduire le style des éléments de sa mémoire en suivant un scénario - avec de nombreuses options possibles - que vous aurez défini. L'aspect novateur de cette librairie réside dans le fait que la génération d'une nouvelle séquence selon votre scénario n'est pas complètement aléatoire : elle répond aux contraintes imposées en choisissant une séquence de labels optimale (qui harmoniquement correspond bien par exemple). Vous avez donc dans cette documentation quelques précisions quant aux facultés de cette librairie (options disponibles etc.) et comment l'utiliser au sein d'OpenMusic. 
 
