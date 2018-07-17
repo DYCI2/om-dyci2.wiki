@@ -65,6 +65,9 @@ Depending on your annotation and storage convention, different patches will need
 
 # MIDI
 
+MIDI works similarly as in the previous audio examples, except that lables would most likely be encoded as MIDI messages (e.g. of type _Lyrics_). OM/o7 also provide tools to process and extract such messages, and use DYCI2 objects in a similar way.
+
+Some examples are provided in the library.
 
 
 # Queries
@@ -74,6 +77,9 @@ The function `dyci2query` allows to get a new generated sequence from a trained 
 **Note:** the labels in the scenario must all be part of the original training labels.
 
 Depending on how the memory was formatted, adequate operations must be done to reconstitute a musical sequence (e.g. concatenating MIDI chucks, sequencing audio buffers, etc.)
+
+<img src="./Images/patch-query.png" width=400>
+
 
 #### Query input
 <img src="./Images/format-query.png" align=right width=220>
