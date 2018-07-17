@@ -12,7 +12,7 @@ Currently **DYCI2GENERATOR** only support strings as memory segments and labels.
 In the simple example below the memory is a simple list of 9 segments ("s1", ..., "s9") indexed by an alphabet of 3 labels ("A", "B", or "C").
 Once the generator is initialized, a query can be made using the **dyi2query** function, and a new list of labels driving the sequence called the _scenario_.
 
-<img src="./Images/dyci2basic.png" align="middle" width=80%>
+<img src="./Images/dyci2basic.png" align="middle" width=60%>
 
 The patch _dyci2generator-basic_ provided with the library reproduces a similar example.
 
