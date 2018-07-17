@@ -40,7 +40,7 @@ From this list needs to be gereated:
 * A list of segments formatted as strings: ("(t1 t2)" "(t2 t3)" ...)
 * A list of labels
 
-<img src="./Images/markers-to-dyci2.png" width=300>
+<img src="./Images/markers-to-dyci2.png" width=400>
 
 The result of a query is a new list of ("(ta ta+1)" ... "(tx tx+1)" ...).
 From this list needs to be retrieved and sequenced segments if the original audio file.
@@ -51,16 +51,20 @@ This can also be done using standard OM audio tools.
 
 #### Get markers and labels from an external software:
 
-OM/o7 provide tools to process files and extract labels and time markers coming from external tools.  
-
 <img src="./Images/AudioSculpt.png" align=right width=220>
 
-AudioSculpt for instance provides powerful means to automatically segment an audio file in beats and let you input labels attached to the beat markers. 
+OM/o7 provide tools to process files and extract labels and time markers coming from external tools.  
+
+IRCAM's [AudioSculpt](http://forumnet.ircam.fr/fr/produit/audiosculpt/) for instance provides powerful means to automatically segment an audio file in beats and let you input labels attached to the beat markers. 
 Markers can then be exported as SDIF files, and imported in OM.
 
 <img src="./Images/getsdifdata.png" align=right width=220>
 
-Depending on your annotation and storage convention, different patches will need to be programmed to retreive the correct foprmat for memory and labels.
+Depending on your annotation and storage convention, different patches will need to be programmed to retreive the correct format for memory and labels.
+
+
+# MIDI
+
 
 
 # Queries
