@@ -1,4 +1,4 @@
-### Welcome to the om-dyci2 pages!
+### Welcome to the om-dyci2 manual pages!
 
 DYCI2 is a set of python modules defining models and tools for creative generation of sequences (and in particular musical sequences) from models of sequences. It implements several models, generative heuristics, time management strategies, and architectures of interactive agents.
 
