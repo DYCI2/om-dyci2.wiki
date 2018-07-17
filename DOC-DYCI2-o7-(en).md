@@ -1,9 +1,7 @@
-DOC DYCI2/o7
-==
-© Victoire Siguret, Jean Bresson, Jérôme Nika — STMS lab IRCAM / CNRS / Sorbonne Université, 2018
-    	 
+    	
+The DYCI2 library was designed for improvisation and style imitation: it works on sequences of abstract labels (e.g. chord labels, etc.) matching segments of a memory. DYCI2 produces new sequences by recombinations of these memory segments, given a scenario expressed as a sequence of labels, and keeping some properties learned from the memory. 
 
-For the development of OpenMusic 7, we worked in accordance with DYCI2 (Dynamics of Creative Improvised Interaction): this is a library designed for improvisation and style imitation. It works with some abstract labels (which could be chords etc.) that have to match with segments of the memory. It tries to reproduce sequences data which are similar to the memory but that not exactly equal. A new aspect of this is that when you makes a new generation, you can drive this generation, with a lot of parameters, find the best correspondance between sequences, following a given scenario, so that is not completely randomized. You will find here some precisions about how using DYCI2 in OpenMusic.
+A new aspect of this is that when you makes a new generation, you can drive this generation, with a lot of parameters, find the best correspondance between sequences, following a given scenario, so that is not completely randomized. You will find here some precisions about how using DYCI2 in OpenMusic.
 
 
 
