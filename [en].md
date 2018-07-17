@@ -71,24 +71,21 @@ Depending on your annotation and storage convention, different patches will need
 
 The function `dyci2query` allows to get a new generated sequence from a trained `DYCI2GENERATOR` object and new list of labels (or _scenario_).
 
-Depending on how the memory was formatted, adequate operations must be done to reconstitute a musical sequence (e.g. concatenating MIDI chucks, sequencing audio buffers, etc.)
-
 **Note:** the labels in the scenario must all be part of the original training labels.
 
+Depending on how the memory was formatted, adequate operations must be done to reconstitute a musical sequence (e.g. concatenating MIDI chucks, sequencing audio buffers, etc.)
 
 #### Query input
 <img src="./Images/format-query.png" align=right width=220>
 
-The `TEXTBUFFER` object can be convenient to easily input queries in `dyci2query`. Use the `:read-mode` input's option to get the adequate contents format (e.g. using the "flat-list" option), and convert to string to match the DYCI2GENERATOR labels' format.
+The `TEXTBUFFER` object can be convenient to easily input queries in `dyci2query`. Use the `:read-mode` input's option to get the adequate contents format (e.g. using the "flat-list" option), and convert to string to match the `DYCI2GENERATOR` labels' format.
+
+=> Avoid space in labels, which might be wrongly parsed and processed.
  
-In order to use the `dyci2query` command, connect on the `SELF` spot an element from the DYCI2 Generator class and on the `QUERY` a labels query formatted like `("lab1" "lab2"...)`. In fact, this query is the result of a patch whose input is your query on the `textbuffer` written like `lab1 lab2 lab3...` and where you have to avoid spaces and replace them by a '-' character. 
-
-This box, `dyci2query`, returns a segments list that respects your contraints. It still must be formatted but that is your result.
-![Making a query](Images/MakeQuery.png "Making a query")
-
-
 # Generation parameters
+
 We also have a lot of options with which you can drive your scenario generation: with the `dyci2setparam` command, you can connect on the `SELF` spot an element from the DYCI2 Generator class, on the `TYPE` spot type of your input (currently, only integers exist in), on the `PARAMETER` spot, the parameter you want to change (currently, only "avoid\_repetitions\_mode" and "max\_continuity" exist) and in the fourth spot, the `VALUE` spot, put the value of your parameter.  
+
 ![Setting parameters](Images/SetParam.png "Setting parameters")
 + `avoid\_repetitions\_mode` : 
     - set at 0: it avoids many use of the same segment from the memory in the output sequence.
