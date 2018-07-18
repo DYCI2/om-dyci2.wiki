@@ -35,7 +35,9 @@ Let's start with an OM audio file (SOUND object) containing labelled markers.
 
 <img src="./Images/sound-markers.png">
 
-In o7, markers and labels can be set and extracted using the `:markers` inputs of the SOUND box. Labeled markers are output as a list of ((time "label") (time "label") ...). 
+In o7, markers and labels can be set and extracted using the `:markers` inputs of the SOUND box. 
+Markers can also be added manually (**CMD + click**) and labelled (select + **L**) within the SOUND object editor.
+Labeled markers are output as a list of ((time "label") (time "label") ...). 
 From this list needs to be gereated:
 * A list of segments formatted as strings: ("(t1 t2)" "(t2 t3)" ...)
 * A list of labels
