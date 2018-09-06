@@ -22,7 +22,7 @@ The patch _dyci2generator-basic_ provided with the library reproduces a similar 
 In most case with real musical sequences, the memory will simply consist in indices or time markers indicating the beginning and end time of each segment.
 These markers can correspond to the markers in an audio file, chords or other events in a MIDI sequence, etc. (see examples below).
 
-Depending on the application at hand, a first trick will be to convert both the list of time markers and the corresponding labels into lists of strings suitablme to initalize a DYCI2Generator. A second trick will be to recombine a sequence from the new list of memory segments. 
+Depending on the application at hand, a first trick will be to convert both the list of time markers and the corresponding labels into lists of strings suitable to initalize a DYCI2Generator. A second trick will be to recombine a sequence from the new list of memory segments. 
 
 Two cases are covered in the library examples: 
 * a segmented and labelled audio file
@@ -38,7 +38,7 @@ Let's start with an OM audio file (SOUND object) containing labelled markers.
 In o7, markers and labels can be set and extracted using the `:markers` inputs of the SOUND box. 
 Markers can also be added manually (**CMD + click**) and labelled (select + **L**) within the SOUND object editor.
 Labeled markers are output as a list of ((time "label") (time "label") ...). 
-From this list needs to be gereated:
+From this list, need to be gereated:
 * A list of segments formatted as strings: ("(t1 t2)" "(t2 t3)" ...)
 * A list of labels
 
@@ -48,7 +48,7 @@ The result of a query is a new list of ("(ta ta+1)" ... "(tx tx+1)" ...).
 From this list needs to be retrieved and sequenced segments if the original audio file.
 This can also be done using standard OM audio tools.
 
-=> See the patch _dyci2generator-audio_ provided in the library
+=> See the example patch _dyci2generator-audio_ included in the library.
 
 
 #### Get markers and labels from an external software:
@@ -67,7 +67,7 @@ Depending on your annotation and storage convention, different patches will need
 
 # MIDI
 
-MIDI works similarly as in the previous audio examples, except that lables would most likely be encoded as MIDI messages (e.g. of type _Lyrics_). OM/o7 also provide tools to process and extract such messages, and use DYCI2 objects in a similar way.
+MIDI works similarly as in the previous audio examples, except that lables would most likely be encoded as MIDI messages (e.g. of type _Lyrics_). OM/o7 also provide tools to process and extract such messages.
 
 Some examples are provided in the library.
 
@@ -92,8 +92,8 @@ The `TEXTBUFFER` object can be convenient to easily input queries in `dyci2query
  
 # Generation parameters
 
-A lot of options and parameters in DYCI2 allow you to drive the scenario generation. 
-The `dyci2setparam` command, allows to set parameyters of the `DYCI2Generator`.
+A lot of options and parameters in DYCI2 allow you to drive the sequence generation. 
+The `dyci2setparam` command, allows to set parameters of the `DYCI2Generator`.
 Select the `parameter` (a string corresponding to its name — see DYCI2 documentation for more info) and set the `value`. 
 
 ![Setting parameters](Images/SetParam.png "Setting parameters")
