@@ -9,7 +9,7 @@ Il est initialisé par une mémoire (liste de "segments" de musique) et une séq
 Actuellement `DYCI2GENERATOR` supporte uniquement des segments et labels exprimés sous forme de chaine de caractères (cf. exemples ci-dessous).
 
 Dans le premier exemple ci-dessous, la mémoire est une simple liste de 9 segments ("s1", ..., "s9") indexée par un alphabet de 3 labels ("A", "B", or "C").
-Une fois le générateur initialisé, une requête (_query_) peut-être faite en utilisant la fonction **dyi2query** et une nouvelle liste de labels guidant la génération, appelée le _scenario_.
+Une fois le générateur initialisé, une requête (_query_) peut-être faite en utilisant la fonction `dyci2query` et une nouvelle liste de labels guidant la génération, appelée le _scenario_.
 
 <img src="./Images/dyci2basic.png" align="middle" width=60%>
 
