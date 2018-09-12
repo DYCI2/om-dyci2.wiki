@@ -109,7 +109,7 @@ Deux paramètres principaux sont opérationnels actuellement:
 + `avoid_repetitions_mode`:
     - 0: interdit la répétition / évite d'utiliser plusieurs fois le même segment dans la séquence générée.
     - 1: limite les répétitions / favorise les segments peu utilisés.
-    - 2: permet toute sles répétitions.
+    - 2: permet toutes les répétitions.
 
 + `max_continuity`: la longeur maximum d'une séquence de segments de la mémoire pouvant être répliquée telle quelle dans la séquence générée.   
 
