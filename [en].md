@@ -35,7 +35,7 @@ Let's start with an OM audio file (SOUND object) containing labelled markers.
 
 <img src="./Images/sound-markers.png">
 
-In o7, markers and labels can be set and extracted using the `:markers` inputs of the SOUND box. 
+In om7, markers and labels can be set and extracted using the `:markers` inputs of the SOUND box. 
 Markers can also be added manually (**CMD + click**) and labelled (select + **L**) within the SOUND object editor.
 Labeled markers are output as a list of ((time "label") (time "label") ...). 
 From this list, need to be gereated:
@@ -55,7 +55,7 @@ This can also be done using standard OM audio tools.
 
 <img src="./Images/AudioSculpt.png" align=right width=300>
 
-OM/o7 provide tools to process files and extract labels and time markers coming from external tools.  
+OM provides tools to process files and extract labels and time markers coming from external tools.  
 
 IRCAM's [AudioSculpt](http://forumnet.ircam.fr/fr/produit/audiosculpt/) for instance provides powerful means to automatically segment an audio file in beats and let you input labels attached to the beat markers. 
 Markers can then be exported as SDIF files, and imported/processed in OM:
@@ -67,7 +67,7 @@ Depending on your annotation and storage convention, different patches will need
 
 # MIDI
 
-MIDI works similarly as in the previous audio examples, except that lables would most likely be encoded as MIDI messages (e.g. of type _Lyrics_). OM/o7 also provide tools to process and extract such messages.
+MIDI works similarly as in the previous audio examples, except that lables would most likely be encoded as MIDI messages (e.g. of type _Lyrics_). OM also provides tools to process and extract such messages.
 
 Some examples are provided in the library.
 
