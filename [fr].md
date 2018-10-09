@@ -32,11 +32,11 @@ Deux cas principaux sont traités ici (et dans le exemples fournis):
 
 # Fichier Audio
 
-Notre premier exemple est un fichier audio (objet SOUND dans OpenMusic/o7) contenant des markers/labels.
+Notre premier exemple est un fichier audio (objet SOUND dans OpenMusic) contenant des markers/labels.
 
 <img src="./Images/sound-markers.png">
 
-o7 permet d'assigner et/ou d'extraire des marqueurs et labels sur les objets SOUND à l'aide de l'entrée `:markers` de la boîte SOUND. 
+om7 permet d'assigner et/ou d'extraire des marqueurs et labels sur les objets SOUND à l'aide de l'entrée `:markers` de la boîte SOUND. 
 Ceux-ci peuvent également être ajoutés manuellement (**CMD + clic**) et édités labelled (selection + **L**) dans l'éditeur de l'objet SOUND.
 Les marqueurs étiquetés sont alors renvoyés en sortir de la boîte SOUND sous la forme d'une liste ((temps "label") (temps "label") ...). 
 A partir de cette liste, doivent être générées :
@@ -47,7 +47,7 @@ A partir de cette liste, doivent être générées :
 
 Le résultat d'une requête sera donc également une liste de la forme : ("(ta ta+1)" ... "(tx tx+1)" ...).
 ... à partir de laquelle il faudra reconstituer et concaténer les segments du fichier audio original.
-Des outils de manipulation de fichiers et _buffers_ audio sont disponibles dans OM/o7.
+Des outils de manipulation de fichiers et _buffers_ audio sont disponibles dans OM.
 
 => Voir le patch _dyci2generator-audio_ inclus dans la bibliothèque.
 
@@ -57,7 +57,7 @@ Des outils de manipulation de fichiers et _buffers_ audio sont disponibles dans 
 
 <img src="./Images/AudioSculpt.png" align=right width=300>
 
-OM/o7 proposent de nombreux outils permettant de parcourir le contenu de fichiers produits par des outils tiers, et d'en extraire des informations telles que les marqueurs temporels et labels textuels.
+OM propose de nombreux outils permettant de parcourir le contenu de fichiers produits par des outils tiers, et d'en extraire des informations telles que les marqueurs temporels et labels textuels.
 
 [AudioSculpt](http://forumnet.ircam.fr/fr/produit/audiosculpt/) (IRCAM) offre par exemple des fonctionalités efficaces pour la segmentation automatique d'un fichier audio en temps (_beats_), et permet d'attacher des labels (texte) aux marqueurs générés.  
 Ceux-ci peuvent ensuite être exportés sous forme d'un fichier au format SDIF, importés puis ytraités dans OM:
@@ -72,7 +72,7 @@ Selon les conventions et methodes d'annotation et de stockage des données, des 
 # MIDI
 
 Le traitement de données MIDI fonctionne d'une façon similaire aux exemples précédents, à la différence que les labels pourront être encodés comme des messages MIDI (par exemple de type _Lyrics_). 
-OM/o7 fournit également des outils pour l'extraction et le traitement de ces messages.
+OM fournit également des outils pour l'extraction et le traitement de ces messages.
 
 Des exemples sont aussi inclus dans la bibliothèque.
 
