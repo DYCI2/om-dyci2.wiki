@@ -111,7 +111,7 @@ Deux paramètres principaux sont opérationnels actuellement:
     - 1: limite les répétitions / favorise les segments peu utilisés.
     - 2: permet toutes les répétitions.
 
-+ `max_continuity`: la longeur maximum d'une séquence de segments de la mémoire pouvant être répliquée telle quelle dans la séquence générée.   
++ `max_continuity`: la longueur maximum d'une séquence de segments de la mémoire pouvant être répliquée telle quelle dans la séquence générée.   
 
 
 
